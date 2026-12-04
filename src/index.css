@@ -1,0 +1,83 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Theme CSS variables — dark is the default */
+:root {
+  --surface-bg: #080B12;
+  --surface-secondary: #0F172A;
+  --surface-card: #111827;
+  --surface-border: rgba(255, 255, 255, 0.08);
+  --text-primary: #F8FAFC;
+  --text-secondary: #94A3B8;
+  --grid-line: rgba(255, 255, 255, 0.04);
+}
+
+:root.dark {
+  /* dark mode matches the existing palette exactly */
+  --surface-bg: #080B12;
+  --surface-secondary: #0F172A;
+  --surface-card: #111827;
+  --surface-border: rgba(255, 255, 255, 0.08);
+  --text-primary: #F8FAFC;
+  --text-secondary: #94A3B8;
+  --grid-line: rgba(255, 255, 255, 0.04);
+}
+
+:root:not(.dark) {
+  /* functional light mode */
+  --surface-bg: #F8FAFC;
+  --surface-secondary: #F1F5F9;
+  --surface-card: #FFFFFF;
+  --surface-border: rgba(0, 0, 0, 0.08);
+  --text-primary: #0F172A;
+  --text-secondary: #475569;
+  --grid-line: rgba(0, 0, 0, 0.04);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply transition-colors duration-300;
+    background-color: var(--surface-bg);
+    color: var(--text-primary);
+  }
+  /* Background grid pattern */
+  .bg-grid {
+    background-image: radial-gradient(var(--grid-line) 1px, transparent 1px),
+      linear-gradient(var(--grid-line) 1px, transparent 1px);
+    background-size: 32px 32px;
+    background-position: 0 0, 16px 16px;
+  }
+}
+
+@layer utilities {
+  .glass {
+    @apply backdrop-blur-md border;
+    background-color: color-mix(in srgb, var(--surface-card) 70%, transparent);
+    border-color: var(--surface-border);
+  }
+  .bento-card {
+    @apply rounded-2xl p-6 transition-all duration-300;
+    background-color: var(--surface-card);
+    border: 1px solid var(--surface-border);
+  }
+  .bento-card:hover {
+    border-color: rgba(99, 102, 241, 0.5);
+    box-shadow: 0 0 15px -3px rgba(99, 102, 241, 0.15);
+  }
+  /* Readable secondary text in both themes */
+  .text-secondary-text {
+    color: var(--text-secondary);
+  }
+}
+
+/* Ensure dark mode keeps the exact original palette for text tokens */
+:root.dark .text-primary-text {
+  color: #F8FAFC;
+}
+:root:not(.dark) .text-primary-text {
+  color: #0F172A;
+}

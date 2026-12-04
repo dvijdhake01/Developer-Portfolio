@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#0F172A"/>
+  <rect x="60" y="100" width="680" height="300" rx="16" fill="#111827" stroke="#22D3EE" stroke-width="2"/>
+  <circle cx="150" cy="200" r="50" fill="#22D3EE" opacity="0.8"/>
+  <circle cx="400" cy="200" r="35" fill="#8B5CF6" opacity="0.7"/>
+  <text x="60" y="460" font-family="monospace" font-size="14" fill="#94A3B8">AI Language Tutor Illustration</text>
+</svg>

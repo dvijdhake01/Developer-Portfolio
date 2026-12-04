@@ -1,0 +1,115 @@
+// Centralized project data
+
+export type ProjectCategory = 'Full Stack' | 'Artificial Intelligence' | 'Data Structures' | 'Cloud';
+
+export interface Project {
+  id: string;
+  name: string;
+  category: ProjectCategory;
+  type: string;
+  description: string;
+  features: string[];
+  tech: string[];
+  github: string;
+  liveDemo?: string;
+  backend?: string;
+  hosting: string;
+  status: string;
+  isFeatured?: boolean;
+  image?: string;
+  isIllustration?: boolean;
+  notes?: string[];
+}
+
+export const projects: Project[] = [
+  {
+    id: 'cleanstreet',
+    name: 'CleanStreet',
+    category: 'Full Stack',
+    type: 'Academic Community Engagement Team Project',
+    description:
+      'CleanStreet is a full-stack civic waste reporting platform developed to support waste management and cleanliness in Pune. The application allows citizens to report waste using photographs, GPS coordinates and interactive maps, with configurable municipal email notification functionality.',
+    features: [
+      'Photo-based waste reporting',
+      'Automatic GPS location detection',
+      'Interactive OpenStreetMap',
+      'Complaint submission',
+      'Complaint tracking',
+      'Admin dashboard',
+      'SQLite database',
+      'Automated email notification support',
+      'Demo and live operating modes',
+    ],
+    tech: ['React', 'TypeScript', 'Tailwind CSS', 'Node.js', 'Express', 'SQLite', 'Leaflet', 'OpenStreetMap'],
+    github: 'https://github.com/dvijdhake01/CleanStreet',
+    liveDemo: 'https://cleanstreet-z6t6.onrender.com/',
+    hosting: 'Render',
+    status: 'Deployed – Educational Demo',
+    isFeatured: true,
+    isIllustration: true,
+    image: '/images/projects/cleanstreet.svg',
+    notes: [
+      'The public deployment is an educational demonstration.',
+      'It uses temporary storage and is not intended for actual municipal complaint reporting.',
+    ],
+  },
+  {
+    id: 'music-playlist-manager',
+    name: 'Music Playlist Manager',
+    category: 'Data Structures',
+    type: 'Academic Data Structures Mini Project',
+    description:
+      'An interactive educational web application demonstrating doubly linked list operations through a music playlist management simulator. The project combines theoretical data structure concepts with modern web visualization.',
+    features: [
+      'Add and remove songs',
+      'Next and previous song navigation',
+      'Simulated music playback',
+      'Interactive doubly linked list visualization',
+      'Node and pointer representation',
+      'C programming documentation',
+      'Algorithm explanations',
+      'Time and space complexity analysis',
+    ],
+    tech: ['React', 'TypeScript', 'Tailwind CSS', 'Vite', 'C Programming Concepts', 'Doubly Linked List', 'Data Structures and Algorithms'],
+    github: 'https://github.com/dvijdhake01/Music-Playlist-Manager',
+    liveDemo: 'https://music-playlist-manager-eight.vercel.app/',
+    hosting: 'Vercel',
+    status: 'Deployed',
+    isIllustration: true,
+    image: '/images/projects/music-playlist.svg',
+    notes: ['Playback is simulated and does not provide actual music streaming.'],
+  },
+  {
+    id: 'ai-language-tutor',
+    name: 'AI Language Tutor',
+    category: 'Artificial Intelligence',
+    type: 'Full Stack Development Project',
+    description:
+      'A full-stack multilingual language-learning application combining interactive lessons, translation quizzes, adaptive difficulty, cloud speech services and optional generative AI.',
+    features: [
+      'English, Spanish, French and German language support',
+      'Interactive lessons',
+      'Translation quizzes',
+      'Adaptive learning difficulty',
+      'Levenshtein distance-based text similarity scoring',
+      'Google Cloud Speech-to-Text integration',
+      'Google Cloud Text-to-Speech integration',
+      'Optional AI story generation',
+      'Browser-based progress tracking',
+    ],
+    tech: ['React', 'JavaScript', 'Node.js', 'Express', 'Google Cloud Speech APIs', 'OpenAI API', 'Levenshtein Distance Algorithm'],
+    github: 'https://github.com/dvijdhake01/AI-Language-Tutor',
+    liveDemo: 'https://ai-language-tutor-sepia.vercel.app/',
+    backend: 'https://ai-language-tutor-backend-xnx2.onrender.com/',
+    hosting: 'Frontend: Vercel, Backend: Render',
+    status: 'Deployed – Limited Demo',
+    isIllustration: true,
+    image: '/images/projects/ai-language-tutor.svg',
+    notes: [
+      'Paid cloud speech and generative AI features are currently disabled and require additional secure API configuration.',
+    ],
+  },
+];
+
+export const projectFilters = ['All Projects', 'Full Stack', 'Artificial Intelligence', 'Data Structures', 'Cloud'] as const;
+export type ProjectFilter = (typeof projectFilters)[number];
