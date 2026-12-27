@@ -1,4 +1,4 @@
-# Dvij Dhake – Developer Portfolio
+# DVIJ DHAKE – Developer Portfolio
 
 A premium, responsive developer portfolio website built with **React**, **TypeScript**, **Vite**, **Tailwind CSS**, **Framer Motion**, and **Lucide React**.
 
@@ -125,14 +125,9 @@ Recommended settings:
 
 Connect your GitHub repository, import the project into Vercel, and deploy. No environment variables or API keys are needed.
 
-## Personal Information
+## Author
 
-- **Name:** Dvij Dhake
-- **Title:** Computer Engineering Student | Full Stack & Cloud Enthusiast
-- **College:** Trinity College of Engineering and Research, Pune
-- **Department:** Computer Engineering, Second Year (SY)
-- **Location:** Pune, Maharashtra, India
-- **Interests:** Full Stack Development, Google Cloud, Artificial Intelligence, DevOps, Data Structures and Algorithms
+**DVIJ DHAKE**
 
 ### Social Profiles
 
